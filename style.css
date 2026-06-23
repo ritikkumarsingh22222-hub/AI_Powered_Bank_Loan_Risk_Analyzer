@@ -1,0 +1,103 @@
+.stApp{
+background: linear-gradient(135deg,#020617,#041b42,#03152f);
+color:white;
+}
+
+.main{
+padding-top:1rem;
+}
+
+.block-container{
+padding-top:1rem;
+padding-bottom:1rem;
+max-width:95%;
+}
+
+.hero{
+background:linear-gradient(90deg,#0f172a,#0b3b8f,#06244d);
+padding:30px;
+border-radius:25px;
+text-align:center;
+border:1px solid #1e3a8a;
+box-shadow:0px 0px 25px rgba(0,140,255,.25);
+}
+
+.hero h1{
+font-size:50px;
+font-weight:700;
+color:white;
+}
+
+.hero p{
+font-size:20px;
+color:#d1d5db;
+}
+
+.card{
+padding:25px;
+border-radius:20px;
+background:rgba(255,255,255,0.05);
+backdrop-filter: blur(20px);
+border:1px solid rgba(255,255,255,.1);
+text-align:center;
+box-shadow:0 0 20px rgba(0,0,0,.4);
+}
+
+.lowrisk{
+background:linear-gradient(90deg,#0b6623,#1f9d55);
+padding:20px;
+border-radius:20px;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+color:white;
+}
+
+.highrisk{
+background:linear-gradient(90deg,#8B0000,#ff3b30);
+padding:20px;
+border-radius:20px;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+color:white;
+}
+
+.metric{
+background:rgba(255,255,255,.05);
+padding:18px;
+border-radius:15px;
+text-align:center;
+}
+
+.stButton button{
+width:100%;
+height:55px;
+border-radius:15px;
+font-size:22px;
+font-weight:bold;
+background:linear-gradient(90deg,#2563eb,#7c3aed);
+color:white;
+border:none;
+}
+/* Input Labels White */
+
+label {
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+/* Number Input Label */
+.stNumberInput label {
+    color: white !important;
+}
+
+/* Selectbox Label */
+.stSelectbox label {
+    color: white !important;
+}
+
+/* Text Input Label */
+.stTextInput label {
+    color: white !important;
+}
